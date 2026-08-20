@@ -50,7 +50,7 @@ To add a drug to the bath:
 
 a) Select the type of drug to be applied from the **Drugs** list.
 
-b) Enter the concentration (in M/litre) of the drug to be added into the **Concentration** box. (Note. Drug concentration are entered and displayed in Scientific Notation; e.g. 1E-6 = 1 x 10^-6.)
+b) Enter the concentration (in M/litre) of the drug to be added into the **Concentration** box. (Note. Drug concentration are entered and displayed in Scientific Notation; e.g. 1E-6 = 1 x 10 to the power -6.)
 
 c) Click the **Add Drug to Bath** button to add the drug to the bath.
 
