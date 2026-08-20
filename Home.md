@@ -49,13 +49,14 @@ The duration of the chart display window can be changed by entering a new value 
 To add a drug to the bath:
 
 a) Select the type of drug to be applied from the **Drugs** list.
+
 b) Enter the concentration (in M/litre) of the drug to be added into the **Concentration** box. (Note. Drug concentration are entered and displayed in Scientific Notation; e.g. 1E-6 = 1 x 10^-6.)
 
-c) Click the **Add Drug** to Bath button to add the drug to the bath.
+c) Click the **Add Drug to Bath** button to add the drug to the bath.
 
 <img width="283" height="218" alt="Image" src="https://github.com/user-attachments/assets/0ba8725a-1555-4266-86be-e999a7930fa6" />
 
-Note. You can remove the drug (and any others that have have been previously applied) by clicking the **Flush** Bath button.
+Note. You can remove the drug (and any others that have have been previously applied) by clicking the **Flush Bath** button.
 
 
 
