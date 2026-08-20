@@ -58,9 +58,19 @@ c) Click the **Add Drug to Bath** button to add the drug to the bath.
 
 Note. You can remove the drug (and any others that have have been previously applied) by clicking the **Flush Bath** button.
 
+# Stimulating the Neuron
+
+
+
 # Changing the Salt Solution
 
-The concentration of calcium (Ca) ions in the bath can be reduced by clicking the 
+The concentration of calcium (Ca) ions in the bath can be reduced by clicking the **Low Calcium Salt Solution**
+
+<img width="293" height="140" alt="Image" src="https://github.com/user-attachments/assets/16a2fab8-9caf-4e8c-babf-c5cc354e2920" />
+
+This replaces the salt solution bathing the brain slice with one containing very few calcium ions. This has inhibits transmitter release from the neurons in the brain slice, removing spontaneous action potential. This can be useful when observing the effect of AEDs on directly stimulated action potential production.
+
+
 
 
 
