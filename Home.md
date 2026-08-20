@@ -40,7 +40,9 @@ Under normal non-epileptic conductions, action potentials can be seen to occur a
 
 **Chart display duration**
 
-The duration of the chart display window can be changed by entering a new value into the **Duration** box or clicking the arrow buttons to increase or decrease the duration.
+The duration of the chart display window can be changed by entering a new value into the **Window Size** box or clicking the arrow buttons to increase or decrease the duration.
+
+<img width="317" height="73" alt="Image" src="https://github.com/user-attachments/assets/38b0ed9d-d41c-4dec-93a0-15c57d8b38b9" />
 
 
 
