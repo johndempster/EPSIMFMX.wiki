@@ -15,15 +15,15 @@ An epileptic seizure is caused by repetitive bursts of abnormal electrical activ
 
 AEDs may reduce excitability by one or more different mechanisms:
 
-# Inhibition of Voltage-gated Sodium Channels
+### Inhibition of Voltage-gated Sodium Channels
 
 The voltage-gated Na ion channel is primarily responsible for the generation of the action potential in neurons. Reduction in the Na channel conductance leads to an increase in the action potential firing threshold and a reduction in the neuron's excitability in response to excitatory synaptic stimuli. Na channel inhibiting drugs which are effective as AEDs, selectively bind to, and prolong, the inactivated state of the Na channel, produced after it opens during an action potential. This causes them to display use-dependent inhibition where the degree of inhibition increases during rapid bursts of action potential, allowing them to selectively terminate the rapid bursts of activity while sparing the normal lower rate activity. 
 
-# Enhancement of Inhibitory Neurotransmission
+### Enhancement of Inhibitory Neurotransmission
 
 Inhibitory neurotransmitters such as GABA act by opening chloride (Cl) ion channels in the neuron membrane, increasing the Cl trans-membrane conductance. This leads to a hyperpolarization of the neuron resting potential, as the resting potential is shifted towards the Cl reversal potential. Neuronal excitability is therefore reduced because larger excitatory stimuli must are now required to reach the action potential firing threshold. AEDs may act by a number of mechanism to enhance GABA neurotransmission, such as prolongation of the open time of the GABA-activated Cl ion channel or by increasing the amount of GABA available at the synapse by inhibiting GABA reuptake.
 
-# Inhibition of Excitatory Neurotransmission
+### Inhibition of Excitatory Neurotransmission
 
 Neuronal excitability can be reduced by reducing the amount of excitatory neurotransmitters such as Glutamate released the presynaptic nerve terminal. Some AEDs act by inhibiting a class of high voltage activated calcium (Ca.HVA) located in the terminal and involved in regulating transmitter release.
 
