@@ -53,6 +53,8 @@ b) Enter the concentration (in M/litre) of the drug to be added into the **Conc
 
 c) Click the **Add Drug** to Bath button to add the drug to the bath.
 
+<img width="283" height="218" alt="Image" src="https://github.com/user-attachments/assets/0ba8725a-1555-4266-86be-e999a7930fa6" />
+
 Note. You can remove the drug (and any others that have have been previously applied) by clicking the **Flush** Bath button.
 
 
