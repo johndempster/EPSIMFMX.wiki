@@ -38,22 +38,22 @@ b) Click the **Record** button to start the chart recorder running. The membra
 
 Under normal non-epileptic conductions, action potentials can be seen to occur at random intervals every few seconds due to interactions between the neuron and the other synaptically connected neurons within the network of neurons in the brain slice.
 
+**Chart display duration**
+
+The duration of the chart display window can be changed by entering a new value into the **Window Size** box or clicking the arrow buttons to increase or decrease the duration.
+
 # Initiating Epileptiform Activity
 
 Electrical activity similar to that observed during a human epileptic fit can be produced artificially in brain slice by adding a number of drugs (the GABA channel antagonist picrotoxin, for instance) or by slightly increasing the concentration of potassium ions in the bathing solution, reducing the resting membrane potential and making the network of neurons in the brain slice more excitable.
 
 To initiate epileptic activity in the brain slice, select the **Epileptic Seizure** option as the brain slice Condition.
 
-
-
+<img width="311" height="96" alt="image" src="https://github.com/user-attachments/assets/0a29020c-5d35-4c9f-8882-d27695d2b688" />
 
 High frequency bursts of action potentials can now be seen replacing the normal activity.
 
 
 
-**Chart display duration**
-
-The duration of the chart display window can be changed by entering a new value into the **Window Size** box or clicking the arrow buttons to increase or decrease the duration.
 
 <img width="317" height="73" alt="Image" src="https://github.com/user-attachments/assets/38b0ed9d-d41c-4dec-93a0-15c57d8b38b9" />
 
