@@ -38,6 +38,8 @@ b) Click the **Record** button to start the chart recorder running. The membra
 
 Under normal non-epileptic conductions, action potentials can be seen to occur at random intervals every few seconds due to interactions between the neuron and the other synaptically connected neurons within the network of neurons in the brain slice.
 
+
+
 **Chart display duration**
 
 The duration of the chart display window can be changed by entering a new value into the **Window Size** box or clicking the arrow buttons to increase or decrease the duration.
@@ -72,7 +74,7 @@ The concentration of calcium (Ca) ions in the bath can be reduced by clicking th
 
 <img width="293" height="140" alt="Image" src="https://github.com/user-attachments/assets/16a2fab8-9caf-4e8c-babf-c5cc354e2920" />
 
-This replaces the salt solution bathing the brain slice with one containing very few calcium ions. This has inhibits transmitter release from the neurons in the brain slice, removing spontaneous action potential. This can be useful when observing the effect of AEDs on directly stimulated action potential production.
+This replaces the salt solution bathing the brain slice with one containing very few calcium ions,  inhibiting transmitter release from the neurons in the brain slice and removing spontaneous action potentials. This can be useful when observing the effect of AEDs on directly stimulated action potential production.
 
 
 
