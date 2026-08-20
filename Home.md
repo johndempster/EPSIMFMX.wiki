@@ -26,6 +26,29 @@ Inhibitory neurotransmitters such as GABA act by opening chloride (Cl) ion chann
 
 Neuronal excitability can be reduced by reducing the amount of excitatory neurotransmitters such as Glutamate released the presynaptic nerve terminal. Some AEDs act by inhibiting a class of high voltage activated calcium (Ca.HVA) located in the terminal and involved in regulating transmitter release.
 
+# Starting an Experiment
+
+To start a new experiment:
+
+a) Click the **New Experiment** button.
+
+b) Click the **Record** button to start the chart recorder running. The membrane potential of the neuron is displayed in the Vm channel of the chart window. You can also display the sodium (INa) and potassium (IK) ion trans-membrane currents.
+
+
+
+
+Under normal non-epileptic conductions, action potentials can be seen to occur at random intervals every few seconds due to interactions between the neuron and the other synaptically connected neurons within the network of neurons in the brain slice.
+
+**Chart display duration**
+
+The duration of the chart display window can be changed by entering a new value into the **Duration** box or clicking the arrow buttons to increase or decrease the duration.
+
+
+
+
+
+
+
 
 
 
