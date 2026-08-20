@@ -34,8 +34,7 @@ a) Click the **New Experiment** button.
 
 b) Click the **Record** button to start the chart recorder running. The membrane potential of the neuron is displayed in the Vm channel of the chart window. You can also display the sodium (INa) and potassium (IK) ion trans-membrane currents.
 
-
-
+<img width="1118" height="691" alt="Image" src="https://github.com/user-attachments/assets/61a8ddd8-1cf3-4674-a281-26fb44571b9b" />
 
 Under normal non-epileptic conductions, action potentials can be seen to occur at random intervals every few seconds due to interactions between the neuron and the other synaptically connected neurons within the network of neurons in the brain slice.
 
