@@ -150,7 +150,7 @@ To load a previously saved recording from a data file, select **Load Experiment*
 
 # Acknowledgements & References
 
-EPSIM was developed in the Strathclyde Institute for Pharmacy and Biomedical Sciences in 2016 by the author, in collaboration with Dr. Trevor Bushell. The simulation is loosely based on the experimental methods used to study AED mechanism of action, in vitro, using brain slices. An example of such as study can be found in West et al. (2018) and Ching-Huei et al (2017).
+EPSIM was developed in the Strathclyde Institute for Pharmacy and Biomedical Sciences in 2016 by the author, in collaboration with Dr. Trevor Bushell. The simulation is loosely based on the experimental methods used to study AED mechanism of action, in vitro, using brain slices. Examples of such studies can be found in West et al. (2018) and Ching-Huei et al. (2017).
 
 EPSIM was created using the Embarcadero Delphi XE software development environment. The neuronal model used is the classic Hodgkin-Huxley squid axon action potential model, modified to use mammalian internal and external ion concentrations with excitatory and inhibitory neurotransmitter conductances added. The Hodgkin-Huxley simulation code was generated using a CellML H-H model, translated into Delphi Pascal code using the Cellular Open Resource program (Garny et al., 2009). Drug-receptor pharmacodynamics are implemented using a simple single site binding model.
 
