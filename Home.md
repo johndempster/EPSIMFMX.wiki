@@ -70,7 +70,7 @@ Note. You can remove the drug (and any others that have have been previously app
 
 # Stimulating the Neuron
 
-Click the **Stimulus On** button to directly stimulate the neuro by injecting a current directly into the cell via patch electrode. The current **Amplitude**, **Duration** and **Rate** of stimulation can be set using the appropriate entry boxes. Click the **Off** button to stop stimulation.
+Click the **Stimulus On** button to directly stimulate the neuron by injecting a current directly into the cell via patch electrode. The current **Amplitude**, **Duration** and **Rate** of stimulation can be set using the appropriate entry boxes. Click the **Off** button to stop stimulation.
 
 <img width="283" height="135" alt="Image" src="https://github.com/user-attachments/assets/93ca0e18-7e3a-4644-a82a-38059480ee83" />
 
