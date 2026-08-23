@@ -86,11 +86,11 @@ This replaces the salt solution bathing the brain slice with one containing very
 
 # Measurements
 
-<img width="854" height="661" alt="image" src="https://github.com/user-attachments/assets/1afc1723-a649-4f9e-a5ce-2c542f36c532" />
-
 ## Action Potential Frequency
 
 The average frequency of action potential (AP) production ( in APs/second or Hz) is measured by counting the number of action potentials that occur over a fixed time period.
+
+<img width="854" height="661" alt="image" src="https://github.com/user-attachments/assets/1afc1723-a649-4f9e-a5ce-2c542f36c532" />
 
 a) Click the **Stop** button to stop recording.
 
@@ -106,15 +106,17 @@ In the example above 9 APs have been observed in a 5 second window, giving a fre
 
 To measure the membrane potential at any point in the recording:
 
+<img width="854" height="661" alt="image" src="https://github.com/user-attachments/assets/1afc1723-a649-4f9e-a5ce-2c542f36c532" />
+
 a) Using the scroll bar at the bottom of the chart recorder display, select a section of the recording containing the potential to be measured.
 
 b) Drag the vertical measurement cursor on the chart display to the point on the recording trace to be measured. The membrane potential at the cursor point (in units of mV.) is displayed below the cursor. 
 
 ## Peak Sodium Current
 
-<img width="857" height="658" alt="image" src="https://github.com/user-attachments/assets/530f5fd3-95d3-4b61-99b1-03e846beaa24" />
-
 To measure the peak sodium current during an action potential:
+
+<img width="857" height="658" alt="image" src="https://github.com/user-attachments/assets/530f5fd3-95d3-4b61-99b1-03e846beaa24" />
 
 a) Tick the **I.Na** option to add the neuron's transmembrane sodium current channel to the chart.
 
