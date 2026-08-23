@@ -84,6 +84,48 @@ The concentration of calcium (Ca) ions in the bath can be reduced by clicking th
 
 This replaces the salt solution bathing the brain slice with one containing very few calcium ions,  inhibiting transmitter release from the neurons in the brain slice and removing spontaneous action potentials. This can be useful when observing the effect of AEDs on directly stimulated action potential production.
 
+# Measurements
+
+<img width="854" height="661" alt="image" src="https://github.com/user-attachments/assets/1afc1723-a649-4f9e-a5ce-2c542f36c532" />
+
+## Action Potential Frequency
+
+The average frequency of action potential (AP) production ( in APs/second or Hz) is measured by counting the number of action potentials that occur over a fixed time period.
+
+a) Click the **Stop** button to stop recording.
+
+b) Select a chart display duration which contains at least 10 action potentials (but not too many to count accurately), by entering a value into the **Window Size** box.
+
+c) Count the number of action potentials visible in the display window. (Note. To be counted as an action potential, the peak of the observed 'spike' must exceed the dashed green zero level.)
+
+d) The average AP frequency is obtained by dividing the observed number of action potentials by the chart display duration.
+
+In the example above 9 APs have been observed in a 5 second window, giving a frequency of 9/5 = 1.8 Hz.
+
+## Membrane Potential
+
+To measure the membrane potential at any point in the recording:
+
+a) Using the scroll bar at the bottom of the chart recorder display, select a section of the recording containing the potential to be measured.
+
+b) Drag the vertical measurement cursor on the chart display to the point on the recording trace to be measured. The membrane potential at the cursor point (in units of mV.) is displayed below the cursor. 
+
+## Peak Sodium Current
+
+<img width="857" height="658" alt="image" src="https://github.com/user-attachments/assets/530f5fd3-95d3-4b61-99b1-03e846beaa24" />
+
+To measure the peak sodium current during an action potential:
+
+a) Tick the **I.Na** option to add the neuron's transmembrane sodium current channel to the chart.
+
+b) Select a chart display duration (e.g. 0.1 s) which is small enough to clearly show the time course of the current.
+
+c) Place the green measurement cursor over the peak of the I.Na current during the action potential.
+
+
+
+
+
 
 
 
